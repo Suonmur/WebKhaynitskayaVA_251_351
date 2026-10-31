@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melia — Оформить заказ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Melia</h1>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="menu.html">Собрать ланч</a>
+                <a href="order.html" id="active">Оформить заказ</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Состав заказа -->
+        <section>
+            <h2>Состав заказа</h2>
+            <p id="empty-order" class="empty-notice" style="display:none;">
+                Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу 
+                <a href="menu.html">Собрать ланч</a>.
+            </p>
+            <div class="dishes" id="order-dishes"></div>
+        </section>
+
+        <!-- Форма -->
+        <section class="order-section">
+            <h2>Оформление заказа</h2>
+            <form class="order-form">
+                <fieldset class="form-block">
+                    <legend>Ваш заказ</legend>
+
+                    <div class="order-category">
+                        <span class="category-title">Суп</span>
+                        <div class="category-value">
+                            <span id="order-soup-name">Блюдо не выбрано</span>
+                            <span id="order-soup-price" class="item-price"></span>
+                        </div>
+                    </div>
+                    <div class="order-category">
+                        <span class="category-title">Главное блюдо</span>
+                        <div class="category-value">
+                            <span id="order-main-name">Блюдо не выбрано</span>
+                            <span id="order-main-price" class="item-price"></span>
+                        </div>
+                    </div>
+                    <div class="order-category">
+                        <span class="category-title">Салат или стартер</span>
+                        <div class="category-value">
+                            <span id="order-salad-name">Блюдо не выбрано</span>
+                            <span id="order-salad-price" class="item-price"></span>
+                        </div>
+                    </div>
+                    <div class="order-category">
+                        <span class="category-title">Напиток</span>
+                        <div class="category-value">
+                            <span id="order-drink-name">Напиток не выбран</span>
+                            <span id="order-drink-price" class="item-price"></span>
+                        </div>
+                    </div>
+                    <div class="order-category">
+                        <span class="category-title">Десерт</span>
+                        <div class="category-value">
+                            <span id="order-dessert-name">Десерт не выбран</span>
+                            <span id="order-dessert-price" class="item-price"></span>
+                        </div>
+                    </div>
+
+                    <div class="total-price-block">
+                        <span class="total-price-title">Стоимость заказа</span>
+                        <span id="total-price" class="total-price-value">0 ₽</span>
+                    </div>
+
+                    <div class="form-group" style="margin-top:20px;">
+                        <label for="comment">Комментарий к заказу:</label>
+                        <textarea id="comment" name="comment" rows="3" placeholder="Особые пожелания"></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-block">
+                    <legend>Ваши данные</legend>
+
+                    <div class="form-group">
+                        <label for="username">Имя:</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="subscribe" name="subscribe" checked>
+                        <label for="subscribe">Получать спецпредложения</label>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Адрес доставки:</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Время доставки:</label>
+                        <div class="radio-options">
+                            <label class="radio-label">
+                                <input type="radio" name="delivery_type" value="asap" checked> Как можно скорее
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="delivery_type" value="by_time"> К определённому времени
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="delivery-time">Укажите время:</label>
+                        <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00" step="300">
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="reset" class="btn-reset">Сбросить</button>
+                        <button type="submit" class="btn-submit">Отправить</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Адрес: г. Москва, ул. Арбат, д. 20</p>
+        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:hello@melia-lunch.ru">hello@melia-lunch.ru</a></p>
+    </footer>
+
+    <script src="js/order.js"></script>
+</body>
+</html>

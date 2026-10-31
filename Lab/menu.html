@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melia — Собрать ланч</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Melia</h1>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="menu.html" id="active">Собрать ланч</a>
+                <a href="order.html">Оформить заказ</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Варианты комбо -->
+        <section class="combo-section">
+            <h2>Доступные варианты ланча</h2>
+            <div class="combo-grid">
+                <!-- Вариант 1 -->
+                <div class="combo-card">
+                    <div class="combo-dishes">
+                        <div class="combo-item">
+                            <img src="images/soup.jpg" alt="Суп">
+                            <span>Суп</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/main.jpg" alt="Главное блюдо">
+                            <span>Главное блюдо</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/salat.jpg" alt="Салат">
+                            <span>Салат</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/tea.jpg" alt="Напиток">
+                            <span>Напиток</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Вариант 2 -->
+                <div class="combo-card">
+                    <div class="combo-dishes">
+                        <div class="combo-item">
+                            <img src="images/soup.jpg" alt="Суп">
+                            <span>Суп</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/main.jpg" alt="Главное блюдо">
+                            <span>Главное блюдо</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/tea.jpg" alt="Напиток">
+                            <span>Напиток</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Вариант 3 -->
+                <div class="combo-card">
+                    <div class="combo-dishes">
+                        <div class="combo-item">
+                            <img src="images/soup.jpg" alt="Суп">
+                            <span>Суп</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/salat.jpg" alt="Салат">
+                            <span>Салат</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/tea.jpg" alt="Напиток">
+                            <span>Напиток</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Вариант 4 -->
+                <div class="combo-card">
+                    <div class="combo-dishes">
+                        <div class="combo-item">
+                            <img src="images/main.jpg" alt="Главное блюдо">
+                            <span>Главное блюдо</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/salat.jpg" alt="Салат">
+                            <span>Салат</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/tea.jpg" alt="Напиток">
+                            <span>Напиток</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Вариант 5 -->
+                <div class="combo-card">
+                    <div class="combo-dishes">
+                        <div class="combo-item">
+                            <img src="images/main.jpg" alt="Главное блюдо">
+                            <span>Главное блюдо</span>
+                        </div>
+                        <div class="combo-item">
+                            <img src="images/tea.jpg" alt="Напиток">
+                            <span>Напиток</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="dessert-info">Десерт можно добавить к любому варианту ланча</p>
+        </section>
+
+        <!-- Специальное предложение -->
+<div class="combo-card special-combo">
+    <div class="combo-badge">−15%</div>
+    <div class="combo-dishes">
+        <div class="combo-item">
+            <img src="images/soup.jpg" alt="Суп">
+            <span>Суп</span>
+        </div>
+        <div class="combo-item">
+            <img src="images/main.jpg" alt="Главное">
+            <span>Главное</span>
+        </div>
+        <div class="combo-item">
+            <img src="images/tea.jpg" alt="Напиток">
+            <span>Напиток</span>
+        </div>
+    </div>
+    <p class="special-text">Спецпредложение</p>
+</div>
+
+        <!-- Супы -->
+        <section>
+            <h2>Выберите суп</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="fish">рыбный</button>
+                <button type="button" class="filter-btn" data-kind="meat">мясной</button>
+                <button type="button" class="filter-btn" data-kind="veg">вегетарианский</button>
+            </div>
+            <div class="dishes" id="soup-container"></div>
+        </section>
+
+        <!-- Главное блюдо -->
+        <section>
+            <h2>Выберите главное блюдо</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="fish">рыбное</button>
+                <button type="button" class="filter-btn" data-kind="meat">мясное</button>
+                <button type="button" class="filter-btn" data-kind="veg">вегетарианское</button>
+            </div>
+            <div class="dishes" id="main-dish-container"></div>
+        </section>
+
+        <!-- Салаты -->
+        <section>
+            <h2>Выберите салат или стартер</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="fish">рыбный</button>
+                <button type="button" class="filter-btn" data-kind="meat">мясной</button>
+                <button type="button" class="filter-btn" data-kind="veg">вегетарианский</button>
+            </div>
+            <div class="dishes" id="salad-container"></div>
+        </section>
+
+        <!-- Напитки -->
+        <section>
+            <h2>Выберите напиток</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="cold">холодный</button>
+                <button type="button" class="filter-btn" data-kind="hot">горячий</button>
+            </div>
+            <div class="dishes" id="drink-container"></div>
+        </section>
+
+        <!-- Десерты -->
+        <section>
+            <h2>Выберите десерт</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="small">маленькая порция</button>
+                <button type="button" class="filter-btn" data-kind="medium">средняя порция</button>
+                <button type="button" class="filter-btn" data-kind="large">большая порция</button>
+            </div>
+            <div class="dishes" id="dessert-container"></div>
+        </section>
+    </main>
+
+    <!-- Sticky-панель перехода к оформлению -->
+    <div id="order-panel" class="order-panel" style="display: none;">
+        <div class="panel-content">
+            <span>Стоимость заказа: <strong id="panel-total">0 ₽</strong></span>
+            <a id="go-to-order" class="panel-link disabled">Перейти к оформлению</a>
+        </div>
+    </div>
+
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Адрес: г. Москва, ул. Арбат, д. 20</p>
+        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:hello@melia-lunch.ru">hello@melia-lunch.ru</a></p>
+    </footer>
+
+    <script src="js/dishes.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
