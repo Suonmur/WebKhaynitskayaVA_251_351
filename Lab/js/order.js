@@ -1,6 +1,10 @@
 const API_KEY = '14680581-d9ea-3a61-a348-e8f4881a2bad';
 const API_BASE = 'https://web-basics-api-gagashaggy.msk1.amvera.tech';
 
+// Что делает страница: сходить на сервер, забрать список заказов,
+// нарисовать его таблицей, а по кнопкам открыть окна «Подробнее»,
+// «Редактирование», «Удаление» и отправить изменения на сервер. 
+
 let dishes = [];
 const selectedDishes = {
     soup: null,
