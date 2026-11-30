@@ -1,0 +1,151 @@
+:root {
+    --melia-tomato: #ff6347; /* Основной цвет бренда (томатный) */
+    --melia-tomato-dark: #e04328; /* Более тёмный оттенок для hover */ 
+    --melia-dark: #1a1a1a; /* Тёмный цвет для заголовков */
+}
+
+body {
+    font-family: 'Roboto', system-ui, sans-serif;
+    color: #333;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--melia-dark) !important;  /* !important нужен, чтобы перебить стили Bootstrap */
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #333 !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--melia-tomato) !important; /* Подсветка активной и при наведении */
+}
+
+.btn-melia {
+    background-color: var(--melia-tomato);
+    border-color: var(--melia-tomato);
+    color: #fff;
+    font-weight: 700;
+    padding: 0.65rem 1.6rem;
+    border-radius: 0.5rem;
+}
+
+.btn-melia:hover {
+    background-color: var(--melia-tomato-dark);
+    border-color: var(--melia-tomato-dark);
+    color: #fff;
+}
+
+.btn-outline-melia {
+    border-color: var(--melia-tomato);
+    color: var(--melia-tomato);
+    font-weight: 700;
+}
+
+.btn-outline-melia:hover {
+    background-color: var(--melia-tomato);
+    color: #fff;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #fff8f6 0%, #fff 60%);
+    padding-top: 4.5rem;
+    padding-bottom: 4rem;
+}
+
+.hero-title {
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.2;
+    color: var(--melia-dark);
+}
+
+.hero-lead {
+    font-size: 1.15rem;
+    color: #555;
+    max-width: 32rem;
+}
+
+.hero-img {
+    border-radius: 1.25rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    object-fit: cover;
+    width: 100%;
+    max-height: 420px;
+}
+
+/* Features */
+.feature-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 1rem;
+    background: #fff0ed;
+    color: var(--melia-tomato);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card {
+    border: none;
+    border-radius: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* CTA */
+.cta-section {
+    background: linear-gradient(120deg, var(--melia-tomato) 0%, #ff8a70 100%);
+    color: #fff;
+    border-radius: 1.5rem;
+}
+
+.cta-section .btn-light {
+    font-weight: 700;
+    color: var(--melia-tomato);
+}
+
+/* Contact */
+.contact-card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.form-control:focus {
+    border-color: var(--melia-tomato);
+    box-shadow: 0 0 0 0.2rem rgba(255, 99, 71, 0.2);
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: #ccc;
+}
+
+footer a {
+    color: #ff9900;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+.section-title {
+    font-weight: 700;
+    color: var(--melia-dark);
+}
