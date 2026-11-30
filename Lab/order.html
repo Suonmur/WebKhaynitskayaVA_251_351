@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Делает страницу адаптивной: ширина равна ширине устройства, начальный масштаб 1 -->
     <title>Melia — Оформить заказ</title>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
@@ -16,6 +17,7 @@
                 <a href="index.html">Главная</a>
                 <a href="menu.html">Собрать ланч</a>
                 <a href="order.html" id="active">Оформить заказ</a>
+                <a href="orders.html">Заказы</a>
                 <a href="#contacts">Контакты</a>
             </nav>
         </div>
@@ -26,10 +28,13 @@
         <section>
             <h2>Состав заказа</h2>
             <p id="empty-order" class="empty-notice" style="display:none;">
+                <!-- Сообщение, которое показывается, если в заказе ничего нет.
+                     Изначально скрыто через style="display:none;" -->
                 Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу 
                 <a href="menu.html">Собрать ланч</a>.
             </p>
             <div class="dishes" id="order-dishes"></div>
+            <!-- Пустой контейнер. Сюда JavaScript будет динамически добавлять выбранные блюда -->
         </section>
 
         <!-- Форма -->
@@ -37,6 +42,7 @@
             <h2>Оформление заказа</h2>
             <form class="order-form">
                 <fieldset class="form-block">
+                    <!-- Группа полей формы. fieldset визуально объединяет связанные элементы -->
                     <legend>Ваш заказ</legend>
 
                     <div class="order-category">
